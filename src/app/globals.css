@@ -1,26 +1,71 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ff7eb3, #ff758c); /* pink gradient */
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background: #fff;
+  text-align: center;
+  padding: 18px;
+  border-bottom: 3px solid #ff4d6d;
+  font-size: 26px;
+  font-weight: bold;
+  color: #ff4d6d;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ff4d6d;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #333;
+  border-bottom: 2px solid #ff4d6d;
+}
+
+/* Main */
+main {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 500px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+footer {
+  background: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  border-top: 3px solid #ff4d6d;
+  margin-top: 40px;
+  color: #ff4d6d;
 }
